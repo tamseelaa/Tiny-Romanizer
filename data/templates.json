@@ -1,0 +1,73 @@
+{
+  "heldout_words": [
+    "sorry",
+    "seven",
+    "white",
+    "tea",
+    "sleep"
+  ],
+  "languages": ["Japanese", "Korean", "Urdu"],
+  "train_forward_templates": [
+    "How do you say {word} in {lang}?",
+    "{lang} for {word}?",
+    "Translate {word} to {lang}.",
+    "What is {word} in {lang}?",
+    "Say {word} in {lang}."
+  ],
+  "train_reverse_templates": [
+    "What does {rom} mean?"
+  ],
+  "heldout_forward_templates": [
+    "Can you tell me {word} in {lang}?",
+    "How is {word} said in {lang}?",
+    "Give me the {lang} word for {word}.",
+    "In {lang}, what is {word}?",
+    "Romanize {word} in {lang}."
+  ],
+  "heldout_reverse_templates": [
+    "Which language and word is {rom}?"
+  ],
+  "paraphrase_templates": [
+    "Tell me how to say {word} in {lang}.",
+    "How would someone say {word} in {lang}?",
+    "What word means {word} in {lang}?",
+    "Write {word} in {lang} letters.",
+    "In {lang}, how do you say {word}?",
+    "Please translate {word} into {lang}.",
+    "Give the {lang} romanization for {word}.",
+    "How do you write {word} in {lang}?",
+    "What is the {lang} term for {word}?",
+    "Translate '{word}' to {lang}."
+  ],
+  "idk_train_nonsense_languages": [
+    "Klingon",
+    "Elvish",
+    "Dothraki",
+    "Valyrian",
+    "Martian"
+  ],
+  "idk_test_nonsense_languages": [
+    "Atlantean",
+    "Huttese",
+    "Simlish",
+    "Minion",
+    "Vulcan"
+  ],
+  "idk_unlisted_words": [
+    "mountain",
+    "computer",
+    "rain",
+    "book",
+    "star",
+    "moon",
+    "tree",
+    "river",
+    "music",
+    "house",
+    "shoe",
+    "cloud",
+    "train",
+    "clock",
+    "glass"
+  ]
+}
