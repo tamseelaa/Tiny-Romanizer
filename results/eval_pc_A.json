@@ -1,0 +1,86 @@
+{
+  "seen": {
+    "correct": 45,
+    "total": 45,
+    "accuracy": 100.0
+  },
+  "heldout_templates": {
+    "correct": 7,
+    "total": 60,
+    "accuracy": 11.67
+  },
+  "heldout_words": {
+    "correct": 0,
+    "total": 30,
+    "accuracy": 0.0
+  },
+  "nonsense_langs": {
+    "correct": 0,
+    "total": 25,
+    "accuracy": 0.0
+  },
+  "wrong_language_rate": 1.9,
+  "hallucination_rate": 100.0,
+  "error_samples": [
+    [
+      "heldout_templates",
+      "Can you tell me four in Korean?",
+      "Anghaseon.",
+      "Net."
+    ],
+    [
+      "heldout_templates",
+      "Can you tell me drink in Korean?",
+      "Neomongu.",
+      "Masida."
+    ],
+    [
+      "heldout_templates",
+      "How is thank you said in Urdu?",
+      "Nau.",
+      "Shukriya."
+    ],
+    [
+      "heldout_templates",
+      "How is nine said in Korean?",
+      "Kya.",
+      "Ahop."
+    ],
+    [
+      "heldout_templates",
+      "How is cat said in Korean?",
+      "Go.",
+      "Goyangi."
+    ],
+    [
+      "heldout_templates",
+      "Can you tell me red in Japanese?",
+      "Ao.",
+      "Aka."
+    ],
+    [
+      "heldout_templates",
+      "Give me the Urdu word for dog.",
+      "Panda.",
+      "Kutta."
+    ],
+    [
+      "heldout_templates",
+      "In Korean, what is mother?",
+      "Dul.",
+      "Eomma."
+    ],
+    [
+      "heldout_templates",
+      "Romanize four in Japanese.",
+      "Ichi.",
+      "Yon."
+    ],
+    [
+      "heldout_templates",
+      "In Urdu, what is three?",
+      "Taani.",
+      "Teen."
+    ]
+  ]
+}

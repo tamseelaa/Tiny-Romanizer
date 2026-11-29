@@ -69,7 +69,7 @@ Upload or open `colab/tiny_romanizer_keras.ipynb` in Google Colab with a **T4 GP
 
 | Model / Variant | Config | Params | Seen % | Held-out Tmpl % | Held-out Word % | Nonsense % | Wrong-Lang % | Hallucination % |
 |---|---|---|---|---|---|---|---|---|
-| PC Baseline (A) | D=64, L=3, H=4, HID=128 | - | - | - | - | - | - | - |
+| PC Baseline (A) | D=64, L=3, H=4, HID=128 | 113,152 | 100.0% | 11.7% | 0.0% | 0.0% | 1.9% | 100.0% |
 | Colab Keras (A) | D=96, L=4, H=4, HID=256 | ~367K | - | - | - | - | - | - |
 | Colab Keras (B) | D=96, L=4, H=4, HID=256 | ~367K | - | - | - | - | - | - |
 | Colab Keras (D) | D=96, L=4, H=4, HID=256 | ~367K | - | - | - | - | - | - |

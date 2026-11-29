@@ -1,0 +1,20 @@
+=== Evaluation Report (Phase 2e) ===
+  seen                :  45/ 45 (100.0%)
+  heldout_templates   :   7/ 60 ( 11.7%)
+  heldout_words       :   0/ 30 (  0.0%)
+  nonsense_langs      :   0/ 25 (  0.0%)
+  wrong_language_rate :   1.9%
+  hallucination_rate  : 100.0%
+
+Sample errors:
+  [heldout_templates] Can you tell me four in Korean? -> 'Anghaseon.' (expected: 'Net.')
+  [heldout_templates] Can you tell me drink in Korean? -> 'Neomongu.' (expected: 'Masida.')
+  [heldout_templates] How is thank you said in Urdu? -> 'Nau.' (expected: 'Shukriya.')
+  [heldout_templates] How is nine said in Korean? -> 'Kya.' (expected: 'Ahop.')
+  [heldout_templates] How is cat said in Korean? -> 'Go.' (expected: 'Goyangi.')
+  [heldout_templates] Can you tell me red in Japanese? -> 'Ao.' (expected: 'Aka.')
+  [heldout_templates] Give me the Urdu word for dog. -> 'Panda.' (expected: 'Kutta.')
+  [heldout_templates] In Korean, what is mother? -> 'Dul.' (expected: 'Eomma.')
+  [heldout_templates] Romanize four in Japanese. -> 'Ichi.' (expected: 'Yon.')
+  [heldout_templates] In Urdu, what is three? -> 'Taani.' (expected: 'Teen.')
+Saved JSON to results/eval_pc_A.json

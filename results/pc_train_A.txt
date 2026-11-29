@@ -1,0 +1,188 @@
+Variant A (450 pairs) | D=64 L=3 H=4 HID=128 | params=113152
+step     1 |   0.0s | lr 0.00002 | loss 4.733
+step    50 |   1.7s | lr 0.00100 | loss 3.576
+step   100 |   3.3s | lr 0.00200 | loss 2.087
+step   150 |   5.2s | lr 0.00200 | loss 1.317
+step   200 |   6.8s | lr 0.00200 | loss 0.844
+step   250 |   8.6s | lr 0.00200 | loss 0.502
+step   300 |  10.2s | lr 0.00199 | loss 0.320
+step   350 |  11.9s | lr 0.00199 | loss 0.204
+step   400 |  13.7s | lr 0.00199 | loss 0.137
+step   450 |  15.6s | lr 0.00199 | loss 0.105
+step   500 |  17.4s | lr 0.00198 | loss 0.094
+step   550 |  19.1s | lr 0.00198 | loss 0.066
+step   600 |  20.8s | lr 0.00198 | loss 0.066
+step   650 |  22.9s | lr 0.00197 | loss 0.053
+step   700 |  25.0s | lr 0.00197 | loss 0.050
+step   750 |  26.8s | lr 0.00196 | loss 0.045
+step   800 |  28.6s | lr 0.00196 | loss 0.040
+step   850 |  30.6s | lr 0.00195 | loss 0.036
+step   900 |  32.5s | lr 0.00194 | loss 0.036
+step   950 |  34.2s | lr 0.00194 | loss 0.037
+step  1000 |  35.9s | lr 0.00193 | loss 0.040
+step  1050 |  37.7s | lr 0.00193 | loss 0.027
+step  1100 |  39.4s | lr 0.00192 | loss 0.032
+step  1150 |  41.2s | lr 0.00191 | loss 0.030
+step  1200 |  42.9s | lr 0.00190 | loss 0.027
+step  1250 |  44.9s | lr 0.00189 | loss 0.023
+step  1300 |  46.7s | lr 0.00189 | loss 0.022
+step  1350 |  48.4s | lr 0.00188 | loss 0.031
+step  1400 |  50.1s | lr 0.00187 | loss 0.030
+step  1450 |  51.9s | lr 0.00186 | loss 0.020
+step  1500 |  53.6s | lr 0.00185 | loss 0.016
+step  1550 |  55.3s | lr 0.00184 | loss 0.022
+step  1600 |  57.0s | lr 0.00183 | loss 0.026
+step  1650 |  58.6s | lr 0.00182 | loss 0.019
+step  1700 |  60.3s | lr 0.00181 | loss 0.030
+step  1750 |  62.0s | lr 0.00180 | loss 0.012
+step  1800 |  63.7s | lr 0.00179 | loss 0.021
+step  1850 |  65.9s | lr 0.00178 | loss 0.018
+step  1900 |  68.0s | lr 0.00176 | loss 0.015
+step  1950 |  69.9s | lr 0.00175 | loss 0.013
+step  2000 |  71.8s | lr 0.00174 | loss 0.016
+step  2050 |  73.6s | lr 0.00173 | loss 0.014
+step  2100 |  75.5s | lr 0.00171 | loss 0.014
+step  2150 |  77.4s | lr 0.00170 | loss 0.008
+step  2200 |  79.2s | lr 0.00169 | loss 0.007
+step  2250 |  80.9s | lr 0.00167 | loss 0.009
+step  2300 |  82.8s | lr 0.00166 | loss 0.014
+step  2350 |  84.5s | lr 0.00164 | loss 0.011
+step  2400 |  86.2s | lr 0.00163 | loss 0.012
+step  2450 |  87.8s | lr 0.00162 | loss 0.007
+step  2500 |  89.5s | lr 0.00160 | loss 0.006
+step  2550 |  91.2s | lr 0.00159 | loss 0.014
+step  2600 |  93.1s | lr 0.00157 | loss 0.023
+step  2650 |  95.2s | lr 0.00156 | loss 0.011
+step  2700 |  96.9s | lr 0.00154 | loss 0.006
+step  2750 |  98.6s | lr 0.00153 | loss 0.009
+step  2800 | 100.3s | lr 0.00151 | loss 0.005
+step  2850 | 101.9s | lr 0.00150 | loss 0.011
+step  2900 | 103.5s | lr 0.00148 | loss 0.009
+step  2950 | 105.1s | lr 0.00147 | loss 0.007
+step  3000 | 106.8s | lr 0.00145 | loss 0.003
+step  3050 | 108.4s | lr 0.00144 | loss 0.006
+step  3100 | 110.0s | lr 0.00142 | loss 0.008
+step  3150 | 111.6s | lr 0.00141 | loss 0.012
+step  3200 | 113.3s | lr 0.00139 | loss 0.012
+step  3250 | 115.1s | lr 0.00138 | loss 0.008
+step  3300 | 116.9s | lr 0.00136 | loss 0.004
+step  3350 | 118.5s | lr 0.00134 | loss 0.006
+step  3400 | 120.2s | lr 0.00133 | loss 0.002
+step  3450 | 121.8s | lr 0.00131 | loss 0.003
+step  3500 | 123.5s | lr 0.00130 | loss 0.007
+step  3550 | 125.1s | lr 0.00128 | loss 0.006
+step  3600 | 126.9s | lr 0.00126 | loss 0.007
+step  3650 | 128.7s | lr 0.00124 | loss 0.002
+step  3700 | 130.3s | lr 0.00123 | loss 0.000
+step  3750 | 132.0s | lr 0.00121 | loss 0.000
+step  3800 | 133.9s | lr 0.00119 | loss 0.000
+step  3850 | 135.6s | lr 0.00118 | loss 0.000
+step  3900 | 137.4s | lr 0.00116 | loss 0.000
+step  3950 | 139.3s | lr 0.00114 | loss 0.000
+step  4000 | 141.1s | lr 0.00112 | loss 0.000
+step  4050 | 142.7s | lr 0.00110 | loss 0.000
+step  4100 | 144.6s | lr 0.00108 | loss 0.000
+step  4150 | 146.5s | lr 0.00107 | loss 0.000
+step  4200 | 148.4s | lr 0.00105 | loss 0.000
+step  4250 | 150.1s | lr 0.00103 | loss 0.000
+step  4300 | 151.8s | lr 0.00101 | loss 0.000
+step  4350 | 153.5s | lr 0.00099 | loss 0.000
+step  4400 | 155.3s | lr 0.00098 | loss 0.000
+step  4450 | 157.3s | lr 0.00096 | loss 0.000
+step  4500 | 159.0s | lr 0.00094 | loss 0.000
+step  4550 | 160.7s | lr 0.00092 | loss 0.000
+step  4600 | 162.4s | lr 0.00090 | loss 0.000
+step  4650 | 164.0s | lr 0.00089 | loss 0.000
+step  4700 | 165.7s | lr 0.00087 | loss 0.000
+step  4750 | 167.6s | lr 0.00085 | loss 0.000
+step  4800 | 169.3s | lr 0.00084 | loss 0.000
+step  4850 | 171.2s | lr 0.00082 | loss 0.000
+step  4900 | 173.1s | lr 0.00080 | loss 0.000
+step  4950 | 175.1s | lr 0.00078 | loss 0.000
+step  5000 | 176.9s | lr 0.00076 | loss 0.000
+step  5050 | 178.8s | lr 0.00074 | loss 0.000
+step  5100 | 180.6s | lr 0.00072 | loss 0.000
+step  5150 | 182.3s | lr 0.00071 | loss 0.000
+step  5200 | 184.0s | lr 0.00069 | loss 0.000
+step  5250 | 186.1s | lr 0.00067 | loss 0.000
+step  5300 | 187.9s | lr 0.00065 | loss 0.000
+step  5350 | 189.6s | lr 0.00064 | loss 0.000
+step  5400 | 191.5s | lr 0.00062 | loss 0.000
+step  5450 | 193.2s | lr 0.00061 | loss 0.000
+step  5500 | 194.9s | lr 0.00059 | loss 0.000
+step  5550 | 196.5s | lr 0.00058 | loss 0.000
+step  5600 | 198.3s | lr 0.00056 | loss 0.000
+step  5650 | 200.0s | lr 0.00055 | loss 0.000
+step  5700 | 201.6s | lr 0.00053 | loss 0.000
+step  5750 | 203.7s | lr 0.00051 | loss 0.000
+step  5800 | 205.5s | lr 0.00050 | loss 0.000
+step  5850 | 207.4s | lr 0.00048 | loss 0.000
+step  5900 | 209.3s | lr 0.00047 | loss 0.000
+step  5950 | 211.0s | lr 0.00045 | loss 0.000
+step  6000 | 212.7s | lr 0.00044 | loss 0.000
+step  6050 | 214.4s | lr 0.00042 | loss 0.000
+step  6100 | 216.1s | lr 0.00041 | loss 0.000
+step  6150 | 217.8s | lr 0.00040 | loss 0.000
+step  6200 | 219.4s | lr 0.00039 | loss 0.000
+step  6250 | 221.2s | lr 0.00037 | loss 0.000
+step  6300 | 223.0s | lr 0.00036 | loss 0.000
+step  6350 | 224.7s | lr 0.00035 | loss 0.000
+step  6400 | 226.6s | lr 0.00033 | loss 0.000
+step  6450 | 228.3s | lr 0.00032 | loss 0.000
+step  6500 | 230.0s | lr 0.00031 | loss 0.000
+step  6550 | 231.9s | lr 0.00030 | loss 0.000
+step  6600 | 234.1s | lr 0.00028 | loss 0.000
+step  6650 | 235.8s | lr 0.00027 | loss 0.000
+step  6700 | 237.5s | lr 0.00026 | loss 0.000
+step  6750 | 239.2s | lr 0.00025 | loss 0.000
+step  6800 | 240.9s | lr 0.00024 | loss 0.000
+step  6850 | 242.6s | lr 0.00023 | loss 0.000
+step  6900 | 244.3s | lr 0.00022 | loss 0.000
+step  6950 | 246.0s | lr 0.00021 | loss 0.000
+step  7000 | 248.0s | lr 0.00020 | loss 0.000
+step  7050 | 250.0s | lr 0.00019 | loss 0.000
+step  7100 | 252.1s | lr 0.00018 | loss 0.000
+step  7150 | 254.0s | lr 0.00017 | loss 0.000
+step  7200 | 255.9s | lr 0.00016 | loss 0.000
+step  7250 | 257.6s | lr 0.00015 | loss 0.000
+step  7300 | 259.3s | lr 0.00015 | loss 0.000
+step  7350 | 261.1s | lr 0.00014 | loss 0.000
+step  7400 | 263.0s | lr 0.00013 | loss 0.000
+step  7450 | 264.7s | lr 0.00013 | loss 0.000
+step  7500 | 266.4s | lr 0.00012 | loss 0.000
+step  7550 | 268.1s | lr 0.00011 | loss 0.000
+step  7600 | 269.7s | lr 0.00011 | loss 0.000
+step  7650 | 271.4s | lr 0.00010 | loss 0.000
+step  7700 | 273.1s | lr 0.00010 | loss 0.000
+step  7750 | 274.9s | lr 0.00009 | loss 0.000
+step  7800 | 276.5s | lr 0.00009 | loss 0.000
+step  7850 | 278.2s | lr 0.00009 | loss 0.000
+step  7900 | 279.9s | lr 0.00008 | loss 0.000
+step  7950 | 281.9s | lr 0.00008 | loss 0.000
+step  8000 | 283.7s | lr 0.00007 | loss 0.000
+step  8050 | 285.6s | lr 0.00007 | loss 0.000
+step  8100 | 287.3s | lr 0.00007 | loss 0.000
+step  8150 | 289.1s | lr 0.00007 | loss 0.000
+step  8200 | 290.8s | lr 0.00006 | loss 0.000
+step  8250 | 292.5s | lr 0.00006 | loss 0.000
+step  8300 | 294.3s | lr 0.00006 | loss 0.000
+step  8350 | 296.2s | lr 0.00006 | loss 0.000
+step  8400 | 297.9s | lr 0.00006 | loss 0.000
+step  8450 | 299.7s | lr 0.00006 | loss 0.000
+Saved checkpoint: models/my_pc_model.pt (8456 steps in 300.0s)
+Exported 8-bit model: models/my_pc_tiny.bin (120784 bytes)
+Saved loss log: results/pc_train_loss.csv
+=== Evaluation Report (Phase 2e) ===
+  seen                :  45/ 45 (100.0%)
+  heldout_templates   :   7/ 60 ( 11.7%)
+  heldout_words       :   0/ 30 (  0.0%)
+  nonsense_langs      :   0/ 25 (  0.0%)
+  wrong_language_rate :   1.9%
+  hallucination_rate  : 100.0%
+
+Sample errors:
+  [heldout_templates] Can you tell me four in Korean? -> 'Anghaseon.' (expected: 'Net.')
+  [heldout_templates] Can you tell me drink in Korean? -> 'Neomongu.' (expected: 'Masida.')
+  [heldout_templates] How is thank you said in Urdu? -> 'Nau.' (expected: 'Shukriya.')
+  [heldout_templates] How is nine said in Korean? -> 'Kya.' (expected: 'Ahop.')
+  [heldout_templates] How is cat said in Korean? -> 'Go.' (expected: 'Goyangi.')

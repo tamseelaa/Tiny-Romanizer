@@ -1,0 +1,8 @@
+[exact] Q: How do you say thank you in Japanese?
+         A: Arigato.
+[paraphrase] Q: In Korean, how do you say water?
+         A: Go.
+[reverse] Q: What does Arigato mean?
+         A: thank you (Japanese).
+[heldout_word] Q: How do you say tea in Japanese?
+         A: Taberu.

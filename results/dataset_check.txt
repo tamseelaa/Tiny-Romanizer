@@ -1,0 +1,7 @@
+Variant A: 450 pairs (max len 50)
+Variant B: 1200 pairs (max len 58)
+Variant D: 1285 pairs (max len 58)
+Eval bucket seen: 45 items
+Eval bucket heldout_templates: 60 items
+Eval bucket heldout_words: 30 items
+Eval bucket nonsense_langs: 25 items
