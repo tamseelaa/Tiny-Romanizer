@@ -74,7 +74,16 @@ Upload or open `colab/tiny_romanizer_keras.ipynb` in Google Colab with a **T4 GP
 | Model / Variant | Config | Params | Seen % | Held-out Tmpl % | Held-out Word % | Nonsense % | Wrong-Lang % | Hallucination % |
 |---|---|---|---|---|---|---|---|---|
 | PC Baseline (A) | D=64, L=3, H=4, HID=128 | 113,152 | 100.0% | 11.7% | 0.0% | 0.0% | 1.9% | 100.0% |
-| Colab Keras (A) | D=96, L=4, H=4, HID=256 | ~367K | - | - | - | - | - | - |
+| Colab Keras (A) | D=96, L=4, H=4, HID=256 | 366,528 | 100.0% | 10.0% | 0.0% | 0.0% | 3.8% | 100.0% |
+
+### PC CPU vs. Colab T4 GPU Benchmark (`D=96, L=4, H=4, HID=256`, `366,528` params)
+
+| Device | Speed (`s/step`) | Throughput (`steps/s`) | 3-Min Steps (Variant A) | Final Loss |
+|---|---|---|---|---|
+| PC CPU (PyTorch) | `0.246 s/step` | `4.1 steps/s` | — | — |
+| Colab T4 GPU (Keras) | `0.0175 s/step` | `57.2 steps/s` | `10,300` | `0.000` |
+
+**Keras Porting Lesson:** Using `@tf.function(input_signature=(tf.TensorSpec([None, None], tf.int32), tf.TensorSpec([None, None], tf.float32)))` prevented TensorFlow from retracing on every variable-length batch, and PyTorch `nn.Linear` weights `(out, in)` must be transposed (`.T`) when copying into Keras `Dense` layers `(in, out)` (achieving `1.53e-05` max logit difference).
 | Colab Keras (B) | D=96, L=4, H=4, HID=256 | ~367K | - | - | - | - | - | - |
 | Colab Keras (D) | D=96, L=4, H=4, HID=256 | ~367K | - | - | - | - | - | - |
 
