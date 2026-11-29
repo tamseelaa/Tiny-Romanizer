@@ -65,6 +65,10 @@ Upload or open `colab/tiny_romanizer_keras.ipynb` in Google Colab with a **T4 GP
 ### Tiny-2.1 Baseline Chat
 ![Baseline chat screenshot](results/baseline_chat.png)
 
+### PC Romanizer Output & Loss Curve (Variant A)
+![PC model output screenshot](results/mymodel_output.png)
+![PC training loss curve](results/pc_train_loss.png)
+
 *(Fill in after running PC baseline, Colab Keras port, Phase 5 architecture sweep, and Phase 6 A/B/D comparison.)*
 
 | Model / Variant | Config | Params | Seen % | Held-out Tmpl % | Held-out Word % | Nonsense % | Wrong-Lang % | Hallucination % |
